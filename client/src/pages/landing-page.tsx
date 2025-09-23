@@ -1,9 +1,9 @@
 const LandingPage = () => {
-    return (
-        <div>
-            <p>landing page</p>
-        </div>
-    )
-}
+  return (
+    <div>
+      <p>landing page</p>
+    </div>
+  );
+};
 
 export default LandingPage;
